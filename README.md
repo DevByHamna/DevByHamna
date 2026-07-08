@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Hamna Maryam! 👋
 
-<!--
-**DevByHamna/DevByHamna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate Developer focused on building clean and user-friendly applications.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 💻 Currently learning and working on [HTML, CSS ,PHP, MySQL UX UL Designer.
+- 🌟 Passionate about open-source and learning new tech stacks.
+- 💬 Ask me about anything related to coding, I'd love to help!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack & Tools
+- **Languages:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
+
+## 📫 How to Reach Me
+- 📧 Email:maryamrafique567@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/maryam-rafique-b37370419?trk=contact-info
+-
